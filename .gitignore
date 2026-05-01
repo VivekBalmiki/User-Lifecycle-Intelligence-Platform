@@ -1,0 +1,25 @@
+# ── Python ─────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ── Jupyter ────────────────────────
+.ipynb_checkpoints/
+
+# ── VS Code ────────────────────────
+.vscode/
+
+# ── Environment Files ──────────────
+.env
+venv/
+env/
+
+# ── System Files ───────────────────
+.DS_Store
+Thumbs.db
+
+# ── Outputs (Optional choice) ──────
+# Uncomment if you DON'T want to push generated charts
+# outputs/charts/
+# outputs/reports/
